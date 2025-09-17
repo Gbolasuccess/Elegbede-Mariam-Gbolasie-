@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elegbede Mariam Gbolasie - Biography</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      color: #fff;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    section {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 1rem 2rem;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #2c3e50;
+    }
+    ul {
+      list-style-type: square;
+      margin-left: 1.5rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #2c3e50;
+      color: #fff;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Elegbede Mariam Gbolasie</h1>
+    <p>Accountant | Researcher | Public Servant</p>
+  </header>
+
+  <section>
+    <h2>Biography</h2>
+    <p>
+      Elegbede Mariam Gbolasie is a Nigerian accountant, researcher, and public servant with expertise in auditing, financial reporting, and the application of technology in accounting. She earned a B.Sc. in Accounting from Fountain University, Osogbo (2013–2017) and an M.Sc. in Accounting from Obafemi Awolowo University, Ile-Ife (2021–2024). In 2024, she joined the Ogun State Civil Service Commission as an Auditor II in the Office of the Auditor-General.
+    </p>
+    <p>
+      She is a co-author of the Springer publication <em>Artificial Intelligence and Performance of Auditors in the Big Four Audit Firms in Nigeria</em>. Known for her gentle and respectful nature, Mariam blends her personal values with her professional responsibilities, making her a well-rounded individual committed to service, knowledge, and impact.
+    </p>
+  </section>
+
+  <section>
+    <h2>Research Interests</h2>
+    <ul>
+      <li>Artificial Intelligence in Accounting & Auditing</li>
+      <li>Public Sector Financial Accountability</li>
+      <li>Corporate Governance & Audit Quality</li>
+      <li>Management Accounting & Decision-Making</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+    <p>
+      Elegbede, M.G. & Salawu, M.K. (2025). <em>Artificial Intelligence and Performance of Auditors in the Big Four Audit Firms in Nigeria</em>. In: International Conference on Accounting and Business (iCAB 2024). Springer Proceedings in Business and Economics.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Elegbede Mariam Gbolasie | Connect: <a href="#" style="color:#fff;">LinkedIn</a> | <a href="#" style="color:#fff;">ResearchGate</a> | <a href="#" style="color:#fff;">ORCID</a></p>
+  </footer>
+</body>
+</html>
